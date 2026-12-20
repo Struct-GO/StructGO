@@ -1,0 +1,12 @@
+{
+  "grad_ckpt_False": {
+    "alloc_gb": 3.119,
+    "reserved_gb": 3.263,
+    "fits_8gb": true
+  },
+  "grad_ckpt_True": {
+    "alloc_gb": 1.602,
+    "reserved_gb": 2.131,
+    "fits_8gb": true
+  }
+}

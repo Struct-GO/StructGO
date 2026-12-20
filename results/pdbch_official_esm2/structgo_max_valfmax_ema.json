@@ -1,0 +1,185 @@
+{
+  "raw": {
+    "mf": {
+      "fmax_global": 0.6491311192512512,
+      "precision": 0.8281742774467626,
+      "recall": 0.49412673050058104,
+      "threshold": 0.24,
+      "n_eval": 2346,
+      "f1_perclass": 0.6189559647008087,
+      "macro_aupr": 0.6012874002086857,
+      "micro_aupr": 0.6574407361123767,
+      "n_active_classes": 470,
+      "smin_cafa_ia": 10.41930026064651,
+      "threshold_cafa_ia": 0.23,
+      "smin_norm_true_ia": 0.5708135138338664,
+      "smin_norm_max_ia": 0.9694884938214927,
+      "smin_perprot_ic": 30.906062239847518,
+      "threshold_perprot_ic": 0.32,
+      "mean_true_ia": 18.253422541917985,
+      "hierarchy": {
+        "n_edges": 463,
+        "violation_rate_strict": 0.27916641348998983,
+        "violation_rate_001": 0.007333837845402035,
+        "mean_violation": 0.0005633829872368248,
+        "proteins_with_violation_001": 0.8729752770673487
+      }
+    },
+    "bp": {
+      "fmax_global": 0.4793967604637146,
+      "precision": 0.7158807022307805,
+      "recall": 0.2657385680260238,
+      "threshold": 0.13,
+      "n_eval": 2346,
+      "f1_perclass": 0.3875985699394501,
+      "macro_aupr": 0.31590844323235573,
+      "micro_aupr": 0.36218144776307165,
+      "n_active_classes": 1929,
+      "smin_cafa_ia": 112.61007672847309,
+      "threshold_cafa_ia": 0.19,
+      "smin_norm_true_ia": 0.7870708646972657,
+      "smin_norm_max_ia": 8.913804730135526,
+      "smin_perprot_ic": 401.1303453210348,
+      "threshold_perprot_ic": 0.37,
+      "mean_true_ia": 143.07488916107542,
+      "hierarchy": {
+        "n_edges": 2663,
+        "violation_rate_strict": 0.1927804183437649,
+        "violation_rate_001": 0.012188114155685294,
+        "mean_violation": 0.000835258314692395,
+        "proteins_with_violation_001": 0.9940323955669225
+      }
+    },
+    "cc": {
+      "fmax_global": 0.5133551955223083,
+      "precision": 0.7760421004040543,
+      "recall": 0.23749314636114527,
+      "threshold": 0.09,
+      "n_eval": 2346,
+      "f1_perclass": 0.363686770088949,
+      "macro_aupr": 0.31054521148664815,
+      "micro_aupr": 0.3708962325766888,
+      "n_active_classes": 298,
+      "smin_cafa_ia": 14.311465320640497,
+      "threshold_cafa_ia": 0.14,
+      "smin_norm_true_ia": 0.762407888030334,
+      "smin_norm_max_ia": 1.2003847408681678,
+      "smin_perprot_ic": 52.201414801438816,
+      "threshold_perprot_ic": 0.49,
+      "mean_true_ia": 18.771402480650995,
+      "hierarchy": {
+        "n_edges": 378,
+        "violation_rate_strict": 0.3391791499208379,
+        "violation_rate_001": 0.006579926656652999,
+        "mean_violation": 0.0005455595355128021,
+        "proteins_with_violation_001": 0.7190963341858483
+      }
+    },
+    "combined": {
+      "fmax_global": 0.5472943584124247,
+      "macro_aupr": 0.4092470183092298,
+      "micro_aupr": 0.4635061388173791,
+      "smin_cafa_ia": 45.78028076992003,
+      "smin_norm_true_ia": 0.7067640888538221,
+      "smin_perprot_ic": 161.41260745410705,
+      "violation_rate_001": 0.008700626219246776,
+      "f1_perclass_val_tuned": 0.4567471015764026
+    }
+  },
+  "propagated": {
+    "mf": {
+      "fmax_global": 0.6485422253608704,
+      "precision": 0.8140003498224482,
+      "recall": 0.5028428155660123,
+      "threshold": 0.24,
+      "n_eval": 2346,
+      "f1_perclass": 0.6216597975138424,
+      "macro_aupr": 0.5992419519581291,
+      "micro_aupr": 0.655257232877708,
+      "n_active_classes": 470,
+      "smin_cafa_ia": 10.39754307619257,
+      "threshold_cafa_ia": 0.27,
+      "smin_norm_true_ia": 0.5696215628776018,
+      "smin_norm_max_ia": 0.9674640450141465,
+      "smin_perprot_ic": 31.0764757658897,
+      "threshold_perprot_ic": 0.35,
+      "mean_true_ia": 18.253422541917985,
+      "hierarchy": {
+        "n_edges": 463,
+        "violation_rate_strict": 0.0,
+        "violation_rate_001": 0.0,
+        "mean_violation": 0.0,
+        "proteins_with_violation_001": 0.0
+      }
+    },
+    "bp": {
+      "fmax_global": 0.4827316105365753,
+      "precision": 0.6910587631868952,
+      "recall": 0.28562521116286294,
+      "threshold": 0.16,
+      "n_eval": 2346,
+      "f1_perclass": 0.4041917556651117,
+      "macro_aupr": 0.3150364241998769,
+      "micro_aupr": 0.35946468820078337,
+      "n_active_classes": 1929,
+      "smin_cafa_ia": 112.21820827917949,
+      "threshold_cafa_ia": 0.21,
+      "smin_norm_true_ia": 0.7843319602564423,
+      "smin_norm_max_ia": 8.882785846760402,
+      "smin_perprot_ic": 401.115246646609,
+      "threshold_perprot_ic": 0.4,
+      "mean_true_ia": 143.07488916107542,
+      "hierarchy": {
+        "n_edges": 2663,
+        "violation_rate_strict": 0.0,
+        "violation_rate_001": 0.0,
+        "mean_violation": 0.0,
+        "proteins_with_violation_001": 0.0
+      }
+    },
+    "cc": {
+      "fmax_global": 0.5156106352806091,
+      "precision": 0.7703833992301685,
+      "recall": 0.2418553349145207,
+      "threshold": 0.09,
+      "n_eval": 2346,
+      "f1_perclass": 0.36813713751200233,
+      "macro_aupr": 0.3090572735163018,
+      "micro_aupr": 0.3766830398836348,
+      "n_active_classes": 298,
+      "smin_cafa_ia": 14.314337139834574,
+      "threshold_cafa_ia": 0.19,
+      "smin_norm_true_ia": 0.7625608770889318,
+      "smin_norm_max_ia": 1.200625616827538,
+      "smin_perprot_ic": 52.30159909505914,
+      "threshold_perprot_ic": 0.49,
+      "mean_true_ia": 18.771402480650995,
+      "hierarchy": {
+        "n_edges": 378,
+        "violation_rate_strict": 0.0,
+        "violation_rate_001": 0.0,
+        "mean_violation": 0.0,
+        "proteins_with_violation_001": 0.0
+      }
+    },
+    "combined": {
+      "fmax_global": 0.5489614903926849,
+      "macro_aupr": 0.4077785498914359,
+      "micro_aupr": 0.4638016536540421,
+      "smin_cafa_ia": 45.643362831735544,
+      "smin_norm_true_ia": 0.7055048000743254,
+      "smin_perprot_ic": 161.49777383585263,
+      "violation_rate_001": 0.0,
+      "f1_perclass_val_tuned": 0.4646628968969855
+    }
+  },
+  "best_epoch": 46,
+  "checkpoint_type": "valfmax_ema",
+  "val_raw_fmax_glob": 0.7806930541992188,
+  "val_loss": 0.017385538565222083,
+  "split_counts": {
+    "train": 24603,
+    "valid": 2570,
+    "test": 2346
+  }
+}

@@ -1,11 +1,11 @@
 """data sub-package — dataset loading and GO annotation utilities."""
 from .annotations import GOAnnotationParser, GOTermAnalyzer
+from .multi_chain_parser import MultiChainAnnotationParser
 from .multi_chain_dataset import (
-    MultiChainAnnotationParser,
     ESM2EmbeddingLoader,
-    ProteinGraphDataset,
-    collate_protein_graphs,
-    get_dataloaders,
+    ProteinGODatasetV11,
+    custom_collate_v11,
+    get_dataloaders_v11,
 )
 from .go_hierarchy import (
     GOHierarchy,
@@ -19,9 +19,9 @@ __all__ = [
     "GOTermAnalyzer",
     "MultiChainAnnotationParser",
     "ESM2EmbeddingLoader",
-    "ProteinGraphDataset",
-    "collate_protein_graphs",
-    "get_dataloaders",
+    "ProteinGODatasetV11",
+    "custom_collate_v11",
+    "get_dataloaders_v11",
     "GOHierarchy",
     "HierarchicalConsistencyLoss",
     "AncestorPropagator",

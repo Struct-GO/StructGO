@@ -1,0 +1,35 @@
+# Python / virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.ipynb_checkpoints/
+
+# Local datasets, caches, and binary outputs
+/data/
+*.npz
+*.npy
+*.pt
+*.pth
+*.zip
+*.tar.gz
+
+# Paper drafts and LaTeX artifacts
+*.tex
+*.pdf
+*.aux
+*.bbl
+*.blg
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+EXPERIMENT_RESULTS_SUMMARY.md
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
