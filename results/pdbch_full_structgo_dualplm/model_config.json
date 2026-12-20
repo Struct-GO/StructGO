@@ -1,0 +1,16 @@
+{
+  "node_dim": 40,
+  "edge_dim": 5,
+  "hidden": 252,
+  "heads": 6,
+  "layers": 4,
+  "chain_emb_dim": 8,
+  "max_chains": 64,
+  "esm_dim": 1280,
+  "pt5_dim": 1024,
+  "n_mf": 489,
+  "n_bp": 1943,
+  "n_cc": 320,
+  "dropout": 0.25,
+  "params": 14984452
+}

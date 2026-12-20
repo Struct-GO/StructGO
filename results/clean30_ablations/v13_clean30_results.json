@@ -1,0 +1,184 @@
+{
+  "raw": {
+    "mf": {
+      "fmax_global": 0.5826647281646729,
+      "precision": 0.7773075398798915,
+      "recall": 0.443221550213596,
+      "threshold": 0.52,
+      "n_eval": 2311,
+      "f1_perclass": 0.5645411577890262,
+      "macro_aupr": 0.5385325444949972,
+      "micro_aupr": 0.5607104831920899,
+      "n_active_classes": 470,
+      "smin_cafa_ia": 11.439939453018868,
+      "threshold_cafa_ia": 0.44,
+      "smin_norm_true_ia": 0.6237498400626297,
+      "smin_norm_max_ia": 1.0421673938295264,
+      "smin_perprot_ic": 35.03229759336494,
+      "threshold_perprot_ic": 0.59,
+      "mean_true_ia": 18.34058899617546,
+      "hierarchy": {
+        "n_edges": 463,
+        "violation_rate_strict": 0.14367103336190049,
+        "violation_rate_001": 0.005378539859606559,
+        "mean_violation": 0.00041242518203279564,
+        "proteins_with_violation_001": 0.7589787970575509
+      }
+    },
+    "bp": {
+      "fmax_global": 0.4125286936759949,
+      "precision": 0.279693115686188,
+      "recall": 0.2340416289281824,
+      "threshold": 0.39,
+      "n_eval": 2311,
+      "f1_perclass": 0.2548390315485893,
+      "macro_aupr": 0.25177144461826373,
+      "micro_aupr": 0.29550128561170314,
+      "n_active_classes": 1929,
+      "smin_cafa_ia": 120.04772377531759,
+      "threshold_cafa_ia": 0.43,
+      "smin_norm_true_ia": 0.8337697875404633,
+      "smin_norm_max_ia": 9.530185382539317,
+      "smin_perprot_ic": 421.3979696713474,
+      "threshold_perprot_ic": 0.54,
+      "mean_true_ia": 143.98185874478165,
+      "hierarchy": {
+        "n_edges": 2663,
+        "violation_rate_strict": 0.14183549329700904,
+        "violation_rate_001": 0.017545598586199685,
+        "mean_violation": 0.0008243472524358823,
+        "proteins_with_violation_001": 0.9978364344439636
+      }
+    },
+    "cc": {
+      "fmax_global": 0.45609429478645325,
+      "precision": 0.6619608480318062,
+      "recall": 0.15317101276353776,
+      "threshold": 0.32,
+      "n_eval": 2311,
+      "f1_perclass": 0.24877745154976583,
+      "macro_aupr": 0.23258351130062055,
+      "micro_aupr": 0.29401373337371034,
+      "n_active_classes": 298,
+      "smin_cafa_ia": 15.27813167509039,
+      "threshold_cafa_ia": 0.36,
+      "smin_norm_true_ia": 0.8148935142559421,
+      "smin_norm_max_ia": 1.2882361657122159,
+      "smin_perprot_ic": 55.31978008977098,
+      "threshold_perprot_ic": 0.46,
+      "mean_true_ia": 18.74862348001438,
+      "hierarchy": {
+        "n_edges": 378,
+        "violation_rate_strict": 0.11358032322982561,
+        "violation_rate_001": 0.0036425743911680736,
+        "mean_violation": 0.00022332749457322227,
+        "proteins_with_violation_001": 0.39982691475551707
+      }
+    },
+    "combined": {
+      "fmax_global": 0.48376257220904034,
+      "macro_aupr": 0.34096250013796053,
+      "micro_aupr": 0.3834085007258345,
+      "smin_cafa_ia": 48.92193163447561,
+      "smin_norm_true_ia": 0.757471047286345,
+      "smin_perprot_ic": 170.58334911816112,
+      "violation_rate_001": 0.008855570945658106,
+      "f1_perclass_val_tuned": 0.35605254696246047
+    }
+  },
+  "propagated": {
+    "mf": {
+      "fmax_global": 0.5846520066261292,
+      "precision": 0.7698643767543923,
+      "recall": 0.45310093841459365,
+      "threshold": 0.54,
+      "n_eval": 2311,
+      "f1_perclass": 0.5704597951106759,
+      "macro_aupr": 0.5377074312735274,
+      "micro_aupr": 0.562376102440175,
+      "n_active_classes": 470,
+      "smin_cafa_ia": 11.425684673806288,
+      "threshold_cafa_ia": 0.45,
+      "smin_norm_true_ia": 0.6229726142485866,
+      "smin_norm_max_ia": 1.0408687972624202,
+      "smin_perprot_ic": 35.06837351095634,
+      "threshold_perprot_ic": 0.59,
+      "mean_true_ia": 18.34058899617546,
+      "hierarchy": {
+        "n_edges": 463,
+        "violation_rate_strict": 0.0,
+        "violation_rate_001": 0.0,
+        "mean_violation": 0.0,
+        "proteins_with_violation_001": 0.0
+      }
+    },
+    "bp": {
+      "fmax_global": 0.41427141427993774,
+      "precision": 0.27979302869979866,
+      "recall": 0.24937695217778147,
+      "threshold": 0.39,
+      "n_eval": 2311,
+      "f1_perclass": 0.26371085004494255,
+      "macro_aupr": 0.25074917430008814,
+      "micro_aupr": 0.2940320746500978,
+      "n_active_classes": 1929,
+      "smin_cafa_ia": 119.96176674663735,
+      "threshold_cafa_ia": 0.44,
+      "smin_norm_true_ia": 0.8331727885196867,
+      "smin_norm_max_ia": 9.523361542882116,
+      "smin_perprot_ic": 421.6928994957079,
+      "threshold_perprot_ic": 0.55,
+      "mean_true_ia": 143.98185874478165,
+      "hierarchy": {
+        "n_edges": 2663,
+        "violation_rate_strict": 0.0,
+        "violation_rate_001": 0.0,
+        "mean_violation": 0.0,
+        "proteins_with_violation_001": 0.0
+      }
+    },
+    "cc": {
+      "fmax_global": 0.45630669593811035,
+      "precision": 0.6602683968157216,
+      "recall": 0.15675216959339655,
+      "threshold": 0.32,
+      "n_eval": 2311,
+      "f1_perclass": 0.2533559324453818,
+      "macro_aupr": 0.23197341856976675,
+      "micro_aupr": 0.2947022457647578,
+      "n_active_classes": 298,
+      "smin_cafa_ia": 15.294371994365266,
+      "threshold_cafa_ia": 0.36,
+      "smin_norm_true_ia": 0.8157597282098459,
+      "smin_norm_max_ia": 1.2896055325351707,
+      "smin_perprot_ic": 55.432842827350534,
+      "threshold_perprot_ic": 0.46,
+      "mean_true_ia": 18.74862348001438,
+      "hierarchy": {
+        "n_edges": 378,
+        "violation_rate_strict": 0.0,
+        "violation_rate_001": 0.0,
+        "mean_violation": 0.0,
+        "proteins_with_violation_001": 0.0
+      }
+    },
+    "combined": {
+      "fmax_global": 0.48507670561472577,
+      "macro_aupr": 0.34014334138112745,
+      "micro_aupr": 0.3837034742850102,
+      "smin_cafa_ia": 48.89394113826964,
+      "smin_norm_true_ia": 0.7573017103260398,
+      "smin_perprot_ic": 170.73137194467157,
+      "violation_rate_001": 0.0,
+      "f1_perclass_val_tuned": 0.36250885920033343
+    }
+  },
+  "best_epoch": 98,
+  "total_epochs_run": 100,
+  "elapsed_sec": 9146.47919678688,
+  "split_counts": {
+    "train": 23900,
+    "valid": 2562,
+    "test": 2311
+  }
+}

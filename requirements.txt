@@ -6,12 +6,15 @@ torch-geometric>=2.4.0
 numpy>=1.24.0
 scipy>=1.10.0
 scikit-learn>=1.3.0
+matplotlib>=3.7.0
 
 # Bioinformatics
 biopython>=1.81
 
-# ESM-2 protein language model (pre-compute embeddings offline)
+# Protein language models (offline embedding extraction)
 fair-esm>=2.0.0
+transformers>=4.40.0
+sentencepiece>=0.2.0
 
 # Utilities
 tqdm>=4.65.0
